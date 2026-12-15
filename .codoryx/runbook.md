@@ -16,6 +16,7 @@ lockfiles:
     command: sh -c 'npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install'
 generated: []
 programs: {}
+agent_config: []
 ---
 
 # react-native-asset
