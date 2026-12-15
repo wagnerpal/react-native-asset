@@ -11,11 +11,13 @@ components:
     test: node_modules/.bin/jest lib/manifest/index.test.js
     test_check: node_modules/.bin/jest --listTests
 lockfiles:
-  path: yarn.lock
-  manifest: package.json
+  - path: yarn.lock
+    manifest: package.json
+    command: sh -c 'npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install'
 generated: []
 programs: {}
 observe: ""
+agent_config: []
 ---
 
 # react-native-asset
