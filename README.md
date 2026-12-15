@@ -69,6 +69,7 @@ npm install --save-dev wagnerpal/react-native-asset#1.0.0
   ```bash
   react-native-asset
   ```
+* To see the list of options, run `react-native-asset --help`
 ## Explanation
 With `react-native link` you have to unlink the files manually, which is hard work.  
 Instead this library writes `link-assets-manifest.json` to the root of `android` and `ios` folders to keep track of the files which it added, for later removing it for you if missing from your `assets`!
@@ -80,6 +81,8 @@ Instead this library writes `link-assets-manifest.json` to the root of `android`
 * `-android-a, --android-assets` - android assets paths, will disable ios linking.
 * `-n-u, --no-unlink` - Not to unlink assets which not longer exists, not recommanded.
 * `-h, --help` - show the list of options and exit.
+
+* `-h, --help` - shows this list.
 
 ## Backward compatability
 * to use react-native 0.59 and below, use version 1.1.4
