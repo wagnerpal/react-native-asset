@@ -32,7 +32,8 @@ notes:
     conditions: A fresh execution environment without node_modules. Seen with 16 CPUs and load 2.7; the container may have 2 CPUs and 4096 MB (CODORYX_CPUS=2, CODORYX_MEMORY_MB=4096). The failure does not depend on load or CPU count.
     seen:
       - S-0013 2026-12-15
-    confirmed: 0
+      - S-0021 2026-12-15
+    confirmed: 1
 ---
 
 # Troubleshooting notes
