@@ -17,6 +17,22 @@ notes:
     seen:
       - S-0002 2026-12-15
     confirmed: 1
+  - name: dependencies-not-installed
+    kind: environment
+    symptom: node_modules/.bin/jest lib/cli.help.test.js lib/manifest/index.test.js exited with code 127
+    tests:
+      - lib/cli.help.test.js
+      - lib/manifest/index.test.js
+    files:
+      - package.json
+    cause: node_modules was absent in the execution environment, so node_modules/.bin/jest did not exist and the shell returned exit 127. Installing the pinned yarn 1 and running yarn install --frozen-lockfile produced the modules, after which the jest run passed 7 of 7.
+    how_to_run: Run sh -c 'npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install --frozen-lockfile' first, then node_modules/.bin/jest lib/cli.help.test.js lib/manifest/index.test.js. If node_modules already exists, this step is not needed.
+    fix: Installed yarn 1 under $HOME/.yarn-tool and ran yarn install --frozen-lockfile. Nothing in the repository was changed to do this.
+    machine: the built-in workers on docker-desktop
+    conditions: A fresh execution environment without node_modules. Seen with 16 CPUs and load 2.7; the container may have 2 CPUs and 4096 MB (CODORYX_CPUS=2, CODORYX_MEMORY_MB=4096). The failure does not depend on load or CPU count.
+    seen:
+      - S-0013 2026-12-15
+    confirmed: 0
 ---
 
 # Troubleshooting notes

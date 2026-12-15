@@ -8,7 +8,7 @@ components:
     setup: sh -c '[ -d /toolcache/node@8/node/bin ] && export PATH="/toolcache/node@8/node/bin:$PATH"; npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install --frozen-lockfile'
     build: ''
     lint: ''
-    test: node_modules/.bin/jest lib/manifest/index.test.js
+    test: node_modules/.bin/jest lib/manifest/index.test.js lib/cli.help.test.js
     test_check: node_modules/.bin/jest --listTests
 observe: CLI output is read as text (stdout of `node lib/cli.js --help`); nothing is seen on a screen
 lockfiles:
@@ -16,6 +16,7 @@ lockfiles:
     command: sh -c 'npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install'
 generated: []
 programs: {}
+agent_config: []
 ---
 
 # react-native-asset
