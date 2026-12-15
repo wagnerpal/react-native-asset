@@ -16,7 +16,8 @@ notes:
     conditions: Node 8, Jest 22, jsdom as the default test environment. The failure does not depend on load or CPU count.
     seen:
       - S-0002 2026-12-15
-    confirmed: 1
+      - S-0021 2026-12-15
+    confirmed: 2
   - name: dependencies-not-installed
     kind: environment
     symptom: node_modules/.bin/jest lib/cli.help.test.js lib/manifest/index.test.js exited with code 127
@@ -32,7 +33,8 @@ notes:
     conditions: A fresh execution environment without node_modules. Seen with 16 CPUs and load 2.7; the container may have 2 CPUs and 4096 MB (CODORYX_CPUS=2, CODORYX_MEMORY_MB=4096). The failure does not depend on load or CPU count.
     seen:
       - S-0013 2026-12-15
-    confirmed: 0
+      - S-0021 2026-12-15
+    confirmed: 2
 ---
 
 # Troubleshooting notes
