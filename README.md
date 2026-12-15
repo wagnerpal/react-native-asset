@@ -72,7 +72,7 @@ npm install --save-dev wagnerpal/react-native-asset#1.0.0
 * To see the list of options, run `react-native-asset --help`
 ## Explanation
 With `react-native link` you have to unlink the files manually, which is hard work.  
-Instead this library writes `link-assets-manifest.json` to the root of `android` and `ios` folders to keep track of the files which it added, for later removing it for you if missing from your `assets`!
+Instead this library writes `link-assets-manifest.json` to the root of `android` and `ios` folders to keep track of the files which it added, for later removing it for you if missing from your `assets`! `react-native-asset --help` lists this file.
 
 ## Parameters
 * `-p, --path` - path to project, defaults to cwd.
