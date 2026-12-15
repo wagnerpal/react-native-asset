@@ -79,6 +79,7 @@ Instead this library writes `link-assets-manifest.json` to the root of `android`
 * `-ios-a, --ios-assets` - ios assets paths, will disable android linking
 * `-android-a, --android-assets` - android assets paths, will disable ios linking.
 * `-n-u, --no-unlink` - Not to unlink assets which not longer exists, not recommanded.
+* `-h, --help` - show the list of options and exit.
 
 ## Backward compatability
 * to use react-native 0.59 and below, use version 1.1.4

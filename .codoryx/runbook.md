@@ -8,7 +8,7 @@ components:
     setup: sh -c 'npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install --frozen-lockfile'
     build: ""
     lint: ""
-    test: node_modules/.bin/jest lib/manifest/index.test.js
+    test: node_modules/.bin/jest lib/manifest/index.test.js lib/cli.help.test.js
     test_check: node_modules/.bin/jest --listTests
 lockfiles:
   - path: yarn.lock
@@ -16,7 +16,7 @@ lockfiles:
     command: sh -c 'npm install --prefix "$HOME/.yarn-tool" yarn@1 --no-audit --no-fund && "$HOME/.yarn-tool/node_modules/.bin/yarn" install'
 generated: []
 programs: {}
-observe: ""
+observe: "The CLI's output is read as text on stdout and stderr (the help list, the pointer line, the config error). Nothing is seen: there is no screen."
 agent_config: []
 ---
 
