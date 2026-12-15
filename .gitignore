@@ -1,2 +1,5 @@
 node_modules/
 .idea/
+
+# Generated files (named in .codoryx/runbook.md)
+coverage/
