@@ -16,7 +16,7 @@ notes:
     conditions: Node 8, Jest 22, jsdom as the default test environment. The failure does not depend on load or CPU count.
     seen:
       - S-0002 2026-12-15
-    confirmed: 0
+    confirmed: 1
 ---
 
 # Troubleshooting notes
